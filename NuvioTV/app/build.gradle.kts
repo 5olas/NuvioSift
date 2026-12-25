@@ -208,7 +208,7 @@ android {
         buildConfigField("String", "SENTRY_DSN", buildConfigString(sentryDsn))
 
         // In-app updater (GitHub Releases, tags sift-N)
-        buildConfigField("String", "GITHUB_OWNER", "\"ZEKEyo\"")
+        buildConfigField("String", "GITHUB_OWNER", "\"5olas\"")
         buildConfigField("String", "GITHUB_REPO", "\"NuvioSift\"")
     }
 
