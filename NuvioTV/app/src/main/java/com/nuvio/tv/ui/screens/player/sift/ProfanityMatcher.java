@@ -25,7 +25,7 @@ public final class ProfanityMatcher {
     static final String[] STRONG = {"*fuck*", "*fuk*", "fck*", "fcuk*", "effing", "cunt*", "motherf*", "nigger*",
         "nigga*", "faggot*", "fag", "fags", "retard", "retarded", "spic", "spics", "chink*", "kike*", "tranny",
         "dyke*", "wetback*"};
-    static final String[] BLASPHEMY = {"oh my god", "my god", "jesus christ", "jesus", "christ", "god", "omg"};
+    static final String[] BLASPHEMY = {"oh my god", "my god", "jesus christ", "jesus", "christ", "god", "omg", "oh my gosh", "oh my lord", "oh lord", "good lord", "good god", "god damn", "gosh"}; 
 
     private final Pattern pattern;
 
@@ -46,7 +46,7 @@ public final class ProfanityMatcher {
             Pattern.CASE_INSENSITIVE | Pattern.UNICODE_CASE);
     }
 
-    private static final ProfanityMatcher STANDARD = new ProfanityMatcher(false, true, true, false);
+    private static final ProfanityMatcher STANDARD = new ProfanityMatcher(true, true, true, true); 
 
     /** Default filter: moderate + strong. */
     public static ProfanityMatcher standard() {
