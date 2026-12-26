@@ -2499,7 +2499,7 @@ private fun ExoPlayerSurface(
             it.syncLetterboxMask(
                 letterboxMaskEnabled && useLibass && libassRenderMode == LibassRenderMode.OVERLAY
             )
-            latestBindSubtitleView(it.subtitleView)
+            it.subtitleView?.alpha = 0f
         }
     )
 
