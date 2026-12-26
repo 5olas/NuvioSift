@@ -40,7 +40,7 @@ internal const val SIFT_MUTE_MARK = '⁠'
 
 private const val SIFT_TICK_MS = 30L
 private const val SIFT_LOG_TAG = "Sift"
-private const val SIFT_PAD_MS = 120L
+private const val SIFT_PAD_MS = 500L
 private const val SIFT_SEEK_US = 2_500_000L
 private const val SIFT_HEAD_START_JUMP_US = 20_000_000L
 private const val SIFT_HEAD_START_US = 5_000_000L
