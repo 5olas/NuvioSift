@@ -25,7 +25,7 @@ public final class ProfanityMatcher {
     static final String[] STRONG = {"*fuck*", "*fuk*", "fck*", "fcuk*", "effing", "cunt*", "motherf*", "nigger*",
         "nigga*", "faggot*", "fag", "fags", "retard", "retarded", "spic", "spics", "chink*", "kike*", "tranny",
         "dyke*", "wetback*"};
-    static final String[] BLASPHEMY = {"oh my god", "my god", "jesus christ", "jesus", "christ", "god", "omg", "oh my gosh", "oh my lord", "oh lord", "good lord", "good god", "god damn", "gosh"}; 
+    static final String[] BLASPHEMY = {"oh my god", "my god", "jesus christ", "jesus", "christ", "god", "omg", "oh my gosh", "oh my lord", "oh lord", "good lord", "good god", "god damn", "gosh", "heck", "what the heck", "what the hell", "son of a bitch", "geez", "jeez", "friggin", "frigging", "frig"};
 
     private final Pattern pattern;
 
